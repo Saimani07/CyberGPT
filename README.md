@@ -1,4 +1,4 @@
-# GPTClone — Production-Grade ChatGPT Clone
+# CyberGPT-Secure AI ChatBot
 
 A full-stack, production-ready ChatGPT clone built with Next.js 14, TypeScript, Tailwind CSS, Prisma, and OpenAI. Features real-time streaming, persistent chat history, full authentication, and a pixel-perfect dark UI.
 
